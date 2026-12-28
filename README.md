@@ -75,10 +75,10 @@ src/main/java/io/github/yizhao19/agent/
 ## 路线图
 
 - [x] 工具注册、参数校验、权限控制、限流、审计
-- [ ] Spring Boot Starter 自动装配
-- [ ] 工具描述自动生成（对接大模型 Function Calling 格式）
-- [ ] 审计日志数据库实现与查询接口
-- [ ] SSE 流式结果返回示例
+- [x] Spring Boot Starter 自动装配
+- [x] 工具描述自动生成（对接大模型 Function Calling 格式）
+- [x] 审计日志数据库实现与查询接口
+- [x] SSE 流式结果返回示例
 
 ## License
 
