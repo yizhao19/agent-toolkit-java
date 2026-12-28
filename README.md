@@ -7,6 +7,14 @@
 ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
 ![Tests](https://img.shields.io/badge/Tests-JUnit%205-blue?style=flat-square)
 
+## 业务场景
+
+**问题**：企业把大模型接进业务系统后，模型能调用查订单、改数据、发通知等工具。没有治理层时，越权调用、刷接口、出事查不到是谁干的，都是真实事故源。
+
+**方案**：所有工具调用走统一入口，依次过参数校验 → 权限校验 → 令牌桶限流 → 执行 → 审计落盘；工具描述可自动生成 Function Calling 格式，Spring Boot 项目引入 Starter 即自动装配。
+
+**效果**：无权限调用在执行前被拒绝、超频调用被限流、每次调用都有审计记录可查。4 个测试场景覆盖正常调用、缺参数、越权、限流，CI 每次提交自动验证。
+
 ## 为什么需要它
 
 很多 Agent Demo 把工具直接暴露给大模型：参数不校验、权限不控制、调用不留痕、频率不限流。
