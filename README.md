@@ -2,6 +2,7 @@
 
 > Java Agent 工具调用工程模板：让大模型的工具调用有权限、有审计、有限流，而不是裸奔。
 
+![CI](https://github.com/yizhao19/agent-toolkit-java/actions/workflows/main.yml/badge.svg)
 ![Java](https://img.shields.io/badge/Java-17-orange?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
 ![Tests](https://img.shields.io/badge/Tests-JUnit%205-blue?style=flat-square)
